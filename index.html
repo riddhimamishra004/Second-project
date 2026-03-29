@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" /> -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</head>
+
+<body>
+  <header class="navbar navbar-expand-lg navbar-light bg-black shadow-sm py-3 sticky-top">
+    <div class="container">
+      <!-- Logo -->
+      <a class="navbar-brand d-flex align-items-center " href="#">
+        <img src="white-logo.png" alt="Quick Application" width="100" height="40" class="me-2">
+        <span class="fw-bold text-dark"></span>
+      </a>
+
+      <!-- Toggler for mobile -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu"
+        aria-controls="mainMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon bg-white rounded"></span>
+      </button>
+
+      <!-- Menu -->
+      <div class="collapse navbar-collapse justify-content-center" id="mainMenu">
+        <ul class="navbar-nav mb-2 mb-lg-0 gap-3 fs-5 ms-auto ">
+          <!-- <li class="nav-item"><a class="nav-link text-white " href="#">Home</a></li> -->
+
+          <div class="btn-group dropdown">
+            <li class="nav-item"><a class="nav-link text-white " href="#">Home</a></li>
+            <button type="button" class="btn border-0 p-0" data-bs-toggle="dropdown" aria-expanded="false">
+              <span class="border-0 text-white"><i class="fa-solid fa-angle-down"></i></span>
+            </button>
+            <ul class="dropdown-menu dropdown-content">
+              <li><a class="dropdown-item" href="#">Action</a></li>
+              <li><a class="dropdown-item" href="#">Another action</a></li>
+              <li><a class="dropdown-item" href="#">Something else here</a></li>
+            </ul>
+          </div>
+          <div class="btn-group dropdown">
+            <li class="nav-item"><a class="nav-link text-white" href="#">Portfolio</a></li>
+            <button type="button" class="btn border-0 p-0" data-bs-toggle="dropdown" aria-expanded="false">
+              <span class="border-0 text-white"><i class="fa-solid fa-angle-down"></i></span>
+            </button>
+            <ul class="dropdown-menu dropdown-content">
+              <li><a class="dropdown-item" href="#">Portfolio</a></li>
+              <li><a class="dropdown-item" href="#">Portfolio details</a></li>
+            </ul>
+          </div>
+          <div class="btn-group dropdown">
+            <li class="nav-item"><a class="nav-link text-white" href="#">Service</a></li>
+            <button type="button" class="btn border-0 p-0" data-bs-toggle="dropdown" aria-expanded="false">
+              <span class="border-0 text-white"><i class="fa-solid fa-angle-down"></i></span>
+            </button>
+            <ul class="dropdown-menu dropdown-content">
+              <li><a class="dropdown-item" href="#">Service</a></li>
+              <li><a class="dropdown-item" href="#">Single Service</a></li>
+            </ul>
+          </div>
+          <!-- <li class="nav-item"><a class="nav-link text-white" href="#">Page's</a></li> -->
+
+          <div class="btn-group dropdown">
+            <li class="nav-item"><a class="nav-link text-white" href="#">Page's</a></li>
+            <button type="button" class="btn border-0 p-0" data-bs-toggle="dropdown" aria-expanded="false">
+              <span class="border-0 text-white"><i class="fa-solid fa-angle-down"></i></span>
+            </button>
+            <ul class="dropdown-menu dropdown-content">
+              <li><a class="dropdown-item" href="#">About</a></li>
+              <li><a class="dropdown-item" href="#">Our Team</a></li>
+              <li><a class="dropdown-item" href="#">Testimonial</a></li>
+              <li>
+                <a class="dropdown-item" href="#">FAQ'S</a>
+              </li>
+              <li><a class="dropdown-item" href="#">Contact Us</a></li>
+            </ul>
+          </div>
+          <!-- <li class="nav-item"><a class="nav-link text-white" href="#">Blogs</a></li> -->
+          <div class="btn-group dropdown">
+            <li class="nav-item"><a class="nav-link text-white" href="#">Blogs</a></li>
+            <button type="button" class="btn border-0 p-0" data-bs-toggle="dropdown" aria-expanded="false">
+              <span class="border-0 text-white"><i class="fa-solid fa-angle-down"></i></span>
+            </button>
+            <ul class="dropdown-menu dropdown-content">
+              <li><a class="dropdown-item" href="#">Our Blogs</a></li>
+              <li><a class="dropdown-item" href="#">Blog Details</a></li>
+            </ul>
+          </div>
+        </ul>
+        <div class="btn ms-auto text-white ">
+          <i class="fa-solid fa-magnifying-glass me-4 fs-4"></i>
+        </div>
+        <br>
+        <button type="button" class="contact btn btn-primary custom-circle-btn fs-5 py-2 px-4 border-0">
+          Contact Us
+        </button>
+      </div>
+
+    </div>
+  </header>
+  <!-- <div class="dropdown">
+  <button class="dropbtn">Dropdown</button>
+  <div class="dropdown-content">
+    <a href="#">Link 1</a>
+    <a href="#">Link 2</a>
+    <a href="#">Link 3</a>
+  </div>
+</div> -->
+  <section>
+    <div style="background-image: url('image.png'); background-size: cover; background-position: center; ;">
+      <div class="container-fluid">
+        <div class="container pb-5">
+          <div class="row align-item-center ">
+            <div class="top-section col-12 col-lg-6  text-white">
+              <!-- <div class="span">
+                <img src="span2.svg">
+                SEO MARKETING AGENCY
+              </div> -->
+              <div class="span d-flex align-items-center">
+                <img src="span2.svg" class="me-2" width="20">
+                <h4 class="mb-0 fs-6"> SEO MARKETING AGENCY
+                </h4>
+              </div>
+              <br>
+              <div class="banner-tittle d-flex">
+                <p class="my-text fw-bold">Boost Your Online Presence With SEO</p>
+
+              </div>
+              <div class="col-lg-12 fs-lg-6 fw-semibold">
+                <p class="banner-tittle-paragraph">Drive More Traffic, Increase Visibility, and Boost Revenue with SEOX
+                  Your Trusted SEO & Digital
+                  Marketing Partner</p>
+              </div>
+              <div class="input-group mb-3 ">
+                <input type="text" class="form-control p-3 rounded-5 
+              border-0 bg-black text-white" placeholder="Audit your website" aria-label="Username"
+                  aria-describedby="basic-addon1">
+                <button type="button" class="fist-button btn btn-primary rounded-5
+               ms-3 bg-light text-black ">Audit</button>
+              </div>
+
+
+              <!-- row row-cols-2 row-cols-lg-5 g-2 g-lg-3 text-light  mt-5 w-100 -->
+              <div class="row mt-3">
+                <div class="ranking col-md-4 col-6">
+                  <div class=" border-0">
+                    <h1 class="rank-1">24</h1>
+                    <p class="cities-1">Countries</p>
+                  </div>
+                </div>
+                <div class="ranking col-md-4 col-6">
+                  <div class=" border-0">
+                    <h1 class="rank-1">11k</h1>
+                    <p class="cities-1">Website Done</p>
+                  </div>
+                </div>
+                <div class="ranking col-md-4 col-6">
+                  <div class=" border-0">
+                    <h1 class="rank-2">10k</h1>
+                    <p class="cities-1">Satisfied Client</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="hero-section col-12 col-lg-6 h-50">
+              <div class="banner_image ">
+                <img src="image copy.png" class="banner_imagee img-fluid" alt="img">
+              </div>
+              <!-- <div class="hero-image-shape1">
+                <img src="hero1-image-shape1.png" class="hero-image-shape1 floating"/>
+              </div> -->
+              <div class="hero-image-shape">
+                <img src="hero1-image-shape2.png" class="hero-image floating" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+  </section>
+  <main>
+    </div>
+    <div class="container">
+      <div class="row mt-5">
+
+
+        <div class="col-lg-4 col-md-12 ">
+          <div class="d-flex align-items-center">
+            <img src="span1.svg" class="me-2" width="30">
+            <h4 class="mb-0">ABOUT US</h4>
+          </div>
+          <h1 class="heding-1">The Result Speaks for Themselves </h1>
+        </div>
+
+        <div class="col-lg-8 col-md-12">
+          <button type="button" class="about-button btn 
+              rounded-5 float-lg-end mb-3">Work With Us</button>
+        </div>
+      </div>
+      <div class="align-items-end  row row-cols-1 row-cols-md-2 row-cols-lg-3 gap-3 gap-md-0  px-2 mb-5">
+        <div class="col">
+          <p class="para-1 fs-5">We’re not just an SEO agency — we’re your partner in achieving measurable growth. With
+            our
+            tailored strategies and cutting-edge tools, we’ve built a legacy of success. </p>
+          <div class="card position-relative border-0">
+            <div class="card-image" style="background-image: url('about1-box-bg1.jpg'); background-size: cover;   ">
+
+              <div class="main_headingg relative  align-items-center py-3 ms-3 text-light ">
+                <h3 class="fs-2 md-fs-1">Clients Served Worldwide</h3>
+                <p class="client fs-6">Partnering with businesses across the globe to achieve outstanding results.</p>
+                <p class="price-1 pe-3 position-absolute bottom-0 end-0 mb-2 me-1 fs-1 fw-bold">500+</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card border-0">
+            <div class="card-image-two " style="background-image: url('about1-box-bg1.jpg'); background-size: cover;  ">
+              <div class="main_heading relative py-3 ms-3 text-light ">
+
+
+                <h3 class="fs-2">Project Successfully Completed</h3>
+                <p class="client fs-6">Delivering customized campaigns that drive traffic and boost conversions.</p>
+                <p class="price-2 pe-3 position-absolute bottom-0 end-0 mb-2 me-1 fs-1 fw-bold ">700+</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card border-0">
+            <div class="card-image-last " style="background-image: url('about1-box-bg1.jpg'); background-size: cover; ">
+
+
+              <div class="main_heading relative mt-3 align-items-center top-0 text-light  ms-3 ">
+                <h3 class="fs-2">Revenue Generated for Clients</h3>
+                <p class="client fs-6">Partnering with businesses across the globe to achieve outstanding results.</p>
+                <p class="price-3 pe-3 p-0 position-absolute bottom-0 end-0 mb-2 me-1 fs-1 fw-bold">$200M+</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+  </main>
+  <section class="our-services">
+    <div class="container-fluid ridd"></div>
+    <div class="container p-5  border-0  ">
+      <div class="row">
+        <div class="col-12 col-lg-6">
+          <div class="d-flex align-items-center">
+            <img src="span1.svg" class="me-2" width="30">
+            <h4 class="mb-0">OUR SERVICES</h4>
+          </div>
+          <div class="border  border-0 rounded-3">
+            <h1 class="heding-1">Result-Driven SEO & Digital Marketing services</h1>
+            <p class="para-1">At SEOX, we provide tailored SEO and digital marketing solutions designed to boost your
+              online
+              visibility, drive targeted traffic, and maximize conversions. </p>
+            <button type="button" class="about-button btn 
+              rounded-5">Views all services</button>
+          </div>
+        </div>
+        <div class="our-service-section col-12 col-lg-6">
+          <div class=" border  border-0 rounded-3 mt-5">
+            <img src="service1-image.png" class="service1-image w-100" />
+          </div>
+        </div>
+      </div>
+      <div
+        class="row row-cols-2 row-cols-lg-3 g-2 mt-5  row-cols-md-2 g-2 g-lg-3 border-0 ms-auto me-auto bg-custom-light-gray ">
+        <div class="multipla-card col-12 col-md-6">
+          <div class="p-4 border d-flex  bg-white border-0  rounded-3 ">
+            <span class="count-1 ">1</span>
+            <div class="ps-3">
+              <span class="my-pointer-element desc-1 fw-semibold fs-5">Search Engine Optimization (SEO)</span>
+              <p class="para-2">Enhance your website’s visibility on search engines with comprehensive SEO strategies
+                including
+                reserarch.</p>
+            </div>
+          </div>
+        </div>
+        <div class="multipla-card col-12 col-md-6">
+          <div class="p-4 border d-flex  bg-white border-0 rounded-3">
+            <span class="count-1">2</span>
+            <div class="ps-3">
+              <span class="my-pointer-element desc-1 fw-semibold fs-5">Content Marketing</span>
+              <p class="para-2">Engage your audience with high-quality, relevant content that drives traffic fosters
+                customer.</p>
+            </div>
+          </div>
+        </div>
+        <div class="multipla-card col-12 col-md-6">
+          <div class="p-4 border d-flex  bg-white border-0 rounded-3">
+            <span class="count-1">3</span>
+            <div class="ps-3">
+              <span class="my-pointer-element desc-1 fw-semibold fs-5">Pay-Per-Click (PPC) Advertising</span>
+              <p class="para-2">Maximize your ROI with targeted PPC campaigns designed to attract the right audience
+                customers.</p>
+            </div>
+          </div>
+        </div>
+        <div class="multipla-card col-12 col-md-6">
+          <div class="p-4 border d-flex bg-white border-0 rounded-3">
+
+            <span class="count-1">4</span>
+            <div class="ps-3">
+              <span class="my-pointer-element desc-1 fw-semibold fs-5">Social Media Marketing</span>
+              <p class="para-2">Build a strong social media presence to connect with your audience, awareness,
+                engagement.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="multipla-card col-12 col-md-6">
+          <div class="p-4 border d-flex  bg-white border-0 rounded-3">
+
+            <span class="count-1">5</span>
+            <div class="ps-3">
+              <span class="my-pointer-element desc-1 fw-semibold fs-5 ">Website Design & Development
+              </span>
+              <p class="para-2">Create a user-friendly, responsive website that not only looks great but also
+                performs
+                exceptionally.</p>
+            </div>
+          </div>
+        </div>
+        <div class="multipla-card col-12 col-md-6">
+          <div class="p-4 border d-flex bg-white border-0 rounded-3">
+            <span class="count-1 fs-5 ">6</span>
+            <div class="ps-3">
+              <span class="my-pointer-element desc-1 fw-semibold fs-5">Analytics & Reporting</span>
+              <p class="para-2">Gain insights into your digital performance detailed reporting to inform your
+                strategy &
+                reporting.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    </div>
+  </section>
+  <section-1>
+    <div class="container overflow-hidden mt-5 border-0 bg-white">
+      <div class="row mt-2">
+        <div class="col">
+          <div class="d-flex align-items-center">
+            <img src="span1.svg" class="me-2" width="30">
+            <h4 class="mb-0">WHY WE CHOOSE US</h4>
+          </div>
+
+          <h1 class="tittle-2 mt-3 fw-bold">Why We're the Right Choice for Your Business</h1>
+
+        </div>
+        <div class="col-lg-6 col-md-12">
+          <button type="button" class="about-button btn rounded-5  mt-3 mb-5
+               me-auto float-lg-end 
+               ">Work With Us</button>
+        </div>
+      </div>
+
+      <div class="row mt-4 border-0">
+        <div class="choose-colom col-12 col-lg-6 border-0">
+          <div class="work-with-us p-3 border bg-light border-0 rounded-3">
+            <img src="choose1-image.png" class="choose1-image w-100" />
+          </div>
+          <div class="choose-shape-img">
+            <img src="choose1-shape.png" class="choose1-shape floating" />
+          </div>
+        </div>
+        <div class="col border-0">
+          <div class="p-3 border  border-0">
+            <div class="container overflow-hidden border-0">
+
+              <div class="row gy-3 gx-3 border-0 ">
+                <div class="multipla-card col-12 col-md-6">
+                  <div class="d-flex  border bg-custom-gray border-0 rounded-3 p-3">
+                    <span class="count-1">1</span>
+                    <div class="ps-3">
+                      <span class="desc-1 fw-semibold fs-5 ">Proven Track Record </span>
+                      <p class="para-2">Hundreds of successful campaigns and satisfied clients.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="multipla-card col-12 col-md-6">
+                  <div class="d-flex border bg-custom-gray border-0 rounded-3 p-3">
+                    <span class="count-1">2</span>
+                    <div class="ps-2">
+                      <span class="desc-1 fw-semibold fs-5 ">Customized Strategies</span>
+                      <p class="para-2">Certified professionals with extensive industry experience.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="multipla-card col-12 col-md-6">
+                  <div class="d-flex border bg-custom-gray border-0 rounded-3 p-3">
+                    <span class="count-1">3</span>
+                    <div class="ps-3">
+                      <span class="desc-1 fw-semibold fs-5 ">Expert team</span>
+                      <p class="para-2">Clear, detailed reports to keep you informed every step of the way.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="multipla-card col-12 col-md-6">
+                  <div class="d-flex border bg-custom-gray border-0 rounded-3 p-3">
+                    <span class="count-1">4</span>
+                    <div class="ps-2">
+                      <span class="desc-1 fw-semibold fs-5 ">Transparent Reporting
+                      </span>
+                      <p class="para-2">Hundreds of successful campaigns and satisfied clients.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section-1>
+  <section-2 class="last-sectiom ">
+    <div class="container-fluid mt-5 p-0">
+      <div class="container py-5   border-0  ">
+        <div class="row gx-5">
+          <div class="col-12 col-lg-6">
+            <div class="border border-0 rounded-3">
+              <div class="d-flex align-items-center">
+                <img src="span1.svg" class="me-2" width="30">
+                <h4 class="mb-0">OUR WORK PROGRESS</h4>
+              </div>
+              <h1 class="heding-1">Our Proven Process for Delivaring Success</h1>
+            </div>
+          </div>
+          <div class="col-12 col-lg-6">
+            <button type="button" class="about-button btn 
+              rounded-5 float-lg-end">Get In Touch</button>
+          </div>
+        </div>
+        <div class="middle-box row d-flex align-items-center mt-5">
+          <div class=" my-content-area col-12 col-lg-4  h-50 ">
+            <div class=" border text-center border-0 rounded-3">
+              <img src="work1-image1.png" class="work1-image1 img-fluid" />
+            </div>
+            <div class="work-shape">
+              <img src="work1-shape (1).png" class="work-shape-image floating" />
+            </div>
+          </div>
+          <div class="col-12 col-lg-8">
+            <div class="my-content border mb-5 border-0 rounded-3 bg-white align-item-right ps-5">
+              <div class="num">1</div>
+              <h1 class="mt-16">Monitoring & Optimization</h1>
+              <p>Continuous monitoring and regular optimizations to keep your campaigns effective and aligned with
+                your goals.</p>
+              <div class="work1-list">
+                <ul class="p-0">
+                  <i class="my-awsome fa-solid fa-check me-2 "></i></span>In-Depth Research</li>
+                  <br>
+                  <i class="my-awsome fa-solid fa-check me-2 "></i></span>Implementation with Precision</li>
+                  <br>
+                  <i class="my-awsome fa-solid fa-check me-2 "></i></span>Transparent Reporting </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section-2>
+
+  <section-3>
+    <div class="container-fluid riddhi ">
+      <div class="container  border-0  ">
+        <div class="row align-items-center ">
+          <div class="col-lg-6 mt-5">
+            <div class="d-flex align-items-center">
+              <img src="span1.svg" class="me-2" width="30">
+              <h4 class="mb-0">TESTIMONISLS</h4>
+            </div>
+
+            <h1 class="proven mt-3 mb-3">Proven success Throught Our Client's Word</h1>
+          </div>
+          <div class="col-lg-6">
+            <button type="button" class="about-button btn btn-primary custom-circle-btn fs-5 float-lg-end border-0">
+              View Al Review's
+            </button>
+          </div>
+        </div>
+        <div class="row mt-5  ">
+          <div class="col-lg-6 col-md-12">
+            <div class="my-content-plaace p-4 d-block border border-0 rounded-3">
+              <div class="text-1 d-flex align-items-center">
+                <img src="tes1-smoll-image1.png" class="E-commerce">
+                <div class="content">
+                  <h5>Sarah M</h5>
+                  <div class="author-info">
+                    <span>E-commerce Owner</span>
+                  </div>
+                  <p>SEOX transformed our online presence. We saw a 300% increase in website months!</p>
+                </div>
+              </div>
+            </div>
+            <div class="border bg-light border-0 rounded-3 mt-4 ">
+              <div class="riyaa p-4 d-block border border-0 rounded-3">
+
+                <div class="text-1 d-flex align-items-center">
+
+                  <img src="tes1-smoll-image2.png" class="E-commerce">
+                  <div class="content">
+                    <h5>John Deo</h5>
+                    <div class="author-info d-flex">
+                      </br>
+                      <span>Marketing Manager</span>
+                    </div>
+                    <p>SEOX transformed our online presence. We saw a 300% increase in website months!</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="border bg-light border-0 rounded-3 mt-4">
+              <div class="seox p-4 d-block border  border-0 rounded-3">
+                <div class="text-1 d-flex align-items-center">
+                  <img src="tes1-smoll-image3.png" class="E-commerce">
+                  <div class="content">
+                    <div class="author-info">
+                      <h5>Alex Hales</h5>
+                      <span>E-commerce Owner</span>
+                    </div>
+                    <p class="testimonial-section mt-2">SEOX transformed our online presence. We saw a 300% increase in
+                      website months!</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+          <div class="test-shape-section col-lg-5 col-md-12">
+            <div class=" border  border-0 rounded-3 ">
+              <img src="tes1-big-image.png" class="image-logoo img-fluid" />
+            </div>
+            <div class="test-shape">
+              <img src="tes1-shape.png" class="test-shape-image floating" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </section-3>
+
+
+  <section-4>
+    <div class="container-fluid ridd mt-5">
+      <div class="container   border-0  ">
+        <div class="row mb-4">
+          <div class="col-lg-6 mt-5 mb-3">
+            <div class="d-flex align-items-center">
+              <img src="span1.svg" class="me-2" width="30">
+              <h4 class="mb-0">OUR BLOG</h4>
+            </div>
+            <h1 class="our-blog mt-4 mb-3 fw-bold text-black">Insights & Updates from the World of SEO marketing Agency
+            </h1>
+          </div>
+          <div class="col-lg-6 mt-5 mb-3">
+            <button type="button" class="browse-button btn btn-primary custom-circle-btn fs-5 float-lg-end border-0">
+              Browse All Category
+            </button>
+          </div>
+        </div>
+        <div class="row align-item-center">
+          <div class="blog-one col-lg-6 p-0">
+            <img src="blog1-image1.png" class="priya w-100">
+          </div>
+          <div class="col-lg-6 rounded-4 bg-light p-0">
+            <div class="vl-blog1-meta pb-16 ps-3 pt-4 pe-3">
+              <a href="#" class="date text-decoration-none text-black fw-semibold"><img src="assets/img/icons/date1.svg"
+                  alt="">
+                12/12/2024</a>
+              <a href="#" class="author text-decoration-none text-black fw-semibold"><img
+                  src="assets/img/icons/author1.svg" alt="">
+                John
+                Doe</a>
+              <h4 class="heading-sec pt-3">Transform Your Online Presence with Expert SEO Strategies – Drive Traffic,
+                Conversions & Business
+                Growth with SEOX.</h4>
+              <p class="paragraph-second mt-16">the digital age, simply having a website isn't enough. To stand out in a
+                sea of
+                competition, you need
+                strategic search engine optimization (SEO) that positions your brand.</p>
+              <button class="read-more bg-white fs-6 fw-bold border-0 ">Read More</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="row align-item-center mt-3 pb-5 p-0">
+          <div class="col-lg-6 rounded-4 bg-light " style="background: aqua;/* padding: 73px 10px; */">
+            <div class="vl-blog1-meta pb-16 ps-3 pt-4 pe-3">
+              <a href="#" class="date text-decoration-none text-black fw-semibold"><img src="assets/img/icons/date1.svg"
+                  alt="">
+                12/12/2024</a>
+              <a href="#" class="author text-decoration-none text-black fw-semibold"><img
+                  src="assets/img/icons/author1.svg" alt="">
+                John
+                Doe</a>
+              <h4 class="heading-sec pt-3">Transform Your Online Presence with Expert SEO Strategies – Drive Traffic,
+                Conversions &amp; Business
+                Growth with SEOX.</h4>
+              <p class="paragraph-one mt-16">the digital age, simply having a website isn't enough. To stand out in a
+                sea of
+                competition, you need
+                strategic search engine optimization (SEO) that positions your brand.</p>
+              <button class="read-more bg-white fs-6 fw-bold border-0 ">Read More</button>
+            </div>
+          </div>
+          <div class="blog-one col-lg-6 p-0">
+            <img src="blog1-image1.png" class="priya w-100">
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </section-4>
+
+
+  <footer>
+    <div class="footer-image w-100 h-100 " style="background-image: url(./footer1-bg.jpg); background-size: cover;">
+      <div class="container align-item-center text-light">
+        <div class="row ">
+          <div class="col-lg-12 text-center mt-5">
+            <h1 class="fw-bold fs-1">Ready To Grow Your Business With SEOX</h1>
+            <p class="bottom-text-area">Let us help
+              you unlock your business's full potential.
+              With tailored SEO
+              strategies
+              and proven digital
+              marketing techniques, we’ll drive traffic, improve conversions, and elevate your brand online. Don’t
+              wait—success starts today!</p>
+            <div class="text-area-second d-flex gap-3 mb-3 mt-5 m-auto w-100  ">
+              <input type="text" class="form-control p-3 rounded-5 
+              border-0" placeholder="Audit your website" aria-label="Username" aria-describedby="basic-addon1"
+                fdprocessedid="8n7rm">
+              <button type="button" class="dipti button btn-primary rounded-5
+                 text-black fw-bold" fdprocessedid="vpin5">Subscribe</button>
+            </div>
+            <div class="my-footer row mt-5 align-item-center mb-5">
+              <div class="sexom col-lg-3 col-md-6">
+                <div class="teg-section">
+                  <img src="white-logo.png" alt="Quick Application" width="100" height="40" class="me-2 mb-3 bg-black">
+                </div>
+                <p class="footer-color mt-2 fw-semibold pe-5">SEOX is a results-driven SEO and digital marketing agency
+                  dedicated to
+                  helping
+                  businesses thrive in
+                  the
+                  digital landscape. </p>
+
+                <div class="vl-footer-social1 text-start mt-20">
+                  <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                  <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                  <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                  <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                </div>
+              </div>
+              <div class=" col-lg-3 col-md-6 mt-2">
+                <h4 class="testing ">Quick Links</h4>
+                <div class="vl-footer-list">
+                  <ul class="wt-footer-first">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="domain.html">Services</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="testimonial.html">Testimonails</a></li>
+                  </ul>
+                </div>
+              </div>
+              <div class="col-lg-3 col-md-6 mt-2">
+                <h4 class="category mb-3 ">Category List</h4>
+                <p class="category-items">Degital Marketing</p>
+                <p class="category-items">SEO Marketing</p>
+                <p class="category-items">Startup Agency</p>
+                <p class="category-items">Social Media Agency</p>
+                <p class="category-items">Web Design Agency</p>
+              </div>
+              <div class="  align-items-center col-lg-3 col-md-6 mt-2">
+                <h4 class="contact mb-3">Contact Information </h4>
+                <div class="single-contact-item">
+                  <div class="icon">
+                    <i class="fa-solid fa-envelope"></i>
+                  </div>
+                  <div class="text">
+                    <a href="mail:support@seoxagency.com">support@123.com</a>
+                  </div>
+                </div>
+                <div class="single-contact-item">
+                  <div class="icon">
+                    <i class="fa-solid fa-location-dot"></i>
+                  </div>
+                  <div class="text">
+                    <a href="#">123 Digital Lane, USA</a>
+                  </div>
+                </div>
+                <div class="single-contact-item">
+                  <div class="icon">
+                    <i class="fa-solid fa-phone"></i>
+                  </div>
+                  <div class="text">
+                    <a href="#">123-567-890</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <hr>
+          </div>
+          <div class="row">
+            <div class="footer-bottom-section col-lg-6  m-auto d-flex justify-content-center ">
+              <p class=" last-para mt-2">Copyright @
+                <i class="fa-solid fa-heart "></i>
+                By Riddhima Mishra
+              </p>
+            </div>
+            <div class="footer-bottom col-lg-6 m-auto d-flex justify-content-center  gap-3">
+              <p class="last-para">Terms & Conditions</p>
+              <p class="last-para">Privarcy Policy</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>
